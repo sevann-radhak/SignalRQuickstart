@@ -43,4 +43,3 @@ public class ChatHub : Hub
         await base.OnDisconnectedAsync(exception);
     }
 }
-
