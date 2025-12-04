@@ -7,6 +7,8 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "backend", "backend", "{1AE8
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SignalR.Demo.Api", "backend\SignalR.Demo.Api\SignalR.Demo.Api.csproj", "{FC1979C5-E966-46E1-838D-5B5189AE1F1B}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SignalR.Demo.Api.Tests", "backend\SignalR.Demo.Api.Tests\SignalR.Demo.Api.Tests.csproj", "{96B3AC63-8060-4124-B743-088B6EFDC2DB}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -29,11 +31,24 @@ Global
 		{FC1979C5-E966-46E1-838D-5B5189AE1F1B}.Release|x64.Build.0 = Release|Any CPU
 		{FC1979C5-E966-46E1-838D-5B5189AE1F1B}.Release|x86.ActiveCfg = Release|Any CPU
 		{FC1979C5-E966-46E1-838D-5B5189AE1F1B}.Release|x86.Build.0 = Release|Any CPU
+		{96B3AC63-8060-4124-B743-088B6EFDC2DB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{96B3AC63-8060-4124-B743-088B6EFDC2DB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{96B3AC63-8060-4124-B743-088B6EFDC2DB}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{96B3AC63-8060-4124-B743-088B6EFDC2DB}.Debug|x64.Build.0 = Debug|Any CPU
+		{96B3AC63-8060-4124-B743-088B6EFDC2DB}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{96B3AC63-8060-4124-B743-088B6EFDC2DB}.Debug|x86.Build.0 = Debug|Any CPU
+		{96B3AC63-8060-4124-B743-088B6EFDC2DB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{96B3AC63-8060-4124-B743-088B6EFDC2DB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{96B3AC63-8060-4124-B743-088B6EFDC2DB}.Release|x64.ActiveCfg = Release|Any CPU
+		{96B3AC63-8060-4124-B743-088B6EFDC2DB}.Release|x64.Build.0 = Release|Any CPU
+		{96B3AC63-8060-4124-B743-088B6EFDC2DB}.Release|x86.ActiveCfg = Release|Any CPU
+		{96B3AC63-8060-4124-B743-088B6EFDC2DB}.Release|x86.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
 	EndGlobalSection
 	GlobalSection(NestedProjects) = preSolution
 		{FC1979C5-E966-46E1-838D-5B5189AE1F1B} = {1AE8ACA6-933B-BF2A-3671-3E2EAC007D16}
+		{96B3AC63-8060-4124-B743-088B6EFDC2DB} = {1AE8ACA6-933B-BF2A-3671-3E2EAC007D16}
 	EndGlobalSection
 EndGlobal
