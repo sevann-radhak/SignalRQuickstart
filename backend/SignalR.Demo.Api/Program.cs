@@ -4,7 +4,12 @@ WebApplicationBuilder builder = WebApplication.CreateBuilder(args);
 
 builder.Services.AddControllers();
 builder.Services.AddEndpointsApiExplorer();
-builder.Services.AddSwaggerGen();
+builder.Services.AddSwaggerGen(options =>
+{
+    options.CustomSchemaIds(type => type.FullName?.Replace("+", "."));
+    options.IgnoreObsoleteActions();
+    options.IgnoreObsoleteProperties();
+});
 
 builder.Services.AddSignalR();
 
