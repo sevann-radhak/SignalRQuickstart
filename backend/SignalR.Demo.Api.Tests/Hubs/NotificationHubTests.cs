@@ -12,3 +12,4 @@ public class NotificationHubTests
         _ = Assert.IsAssignableFrom<Hub>(hub);
     }
 }
+

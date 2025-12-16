@@ -12,3 +12,4 @@ public class ChatHubTests
         _ = Assert.IsAssignableFrom<Hub>(hub);
     }
 }
+
